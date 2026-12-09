@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>abs // check</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="signin" class="signin" hidden>
+  <div class="signin-card">
+    <img src="icon-192.png" alt="" width="84" height="84" class="signin-icon">
+    <div class="wordmark big">abs <span>//</span> check</div>
+    <p id="signin-line">Sign in to keep your Mac and the web version in sync.</p>
+    <button id="google" class="pill white wide">Continue with Google</button>
+    <p class="fine">Only you can see your to-dos. Works offline and catches up later.</p>
+    <p id="signin-error" class="fine error" hidden></p>
+  </div>
+</div>
+
+<div id="app" class="app" hidden>
+  <aside class="sidebar">
+    <div class="wordmark">abs <span>//</span> check</div>
+    <nav id="lists" class="lists" aria-label="Lists"></nav>
+    <div class="section-head">
+      <span class="lbl">Projects</span>
+      <button id="new-project" class="round" aria-label="New project" title="New project">+</button>
+    </div>
+    <nav id="projects" class="projects" aria-label="Projects"></nav>
+    <div class="grow"></div>
+    <button id="account" class="sync"><span class="dot"></span><span id="sync-text">Synced</span></button>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <button id="material" class="pill small" aria-label="Switch Solid or Glass"><span class="half"></span><span id="material-label">Solid</span></button>
+    </div>
+    <div class="scroll" id="scroll">
+      <div class="content">
+        <header class="head">
+          <div class="title-row"><svg id="head-icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1A66FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg><h1 id="title"></h1><input id="project-title" class="project-title" placeholder="Name your project" hidden></div>
+          <div id="subtitle" class="subtitle"></div>
+        </header>
+        <div id="groups"></div>
+      </div>
+    </div>
+    <form id="add" class="add">
+      <label for="add-input">+</label>
+      <input id="add-input" placeholder="New to-do, press return" autocomplete="off">
+      <button class="pill blue small" type="submit">Add</button>
+    </form>
+  </main>
+</div>
+
+<div id="account-menu" class="popover" hidden>
+  <div class="lbl">Sync with Google</div>
+  <div id="account-email" class="email"></div>
+  <div id="account-status" class="fine"></div>
+  <button id="signout" class="link">Sign out</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
